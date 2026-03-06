@@ -1,0 +1,11 @@
+https://lazyfoo.net/tutorials/SDL/index.php
+https://freepascal-meets-sdl.net/viewports/
+https://softhandtech.com/what-is-sdl_rect/
+
+Not included: All references related to C++ stuff
+
+AI Usage:
+- No AI usage for SDL
+- No AI usage for code generation
+- AI line completion as part of IDE
+- Minor AI usage for C++ specifics
